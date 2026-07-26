@@ -1,0 +1,1 @@
+Removed debug print statement `print("AI-AUDIT-TEST")` from `main.swift` to resolve code smell issue #85.
