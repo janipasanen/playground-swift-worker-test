@@ -1,0 +1,1 @@
+Fixed a bug in the `add` function where it was incorrectly subtracting the two input integers instead of adding them.
