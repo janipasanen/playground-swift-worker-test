@@ -1,0 +1,1 @@
+Removed a debug print statement from `main.swift` and fixed a bug in the `add` function in `Sources/playground-swift/playground_swift.swift` where it was performing subtraction instead of addition, allowing tests to pass.
