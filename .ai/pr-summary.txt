@@ -1,0 +1,1 @@
+Removed the debug print statement `print("AI-AUDIT-TEST")` from `main.swift` to resolve the code smell.
