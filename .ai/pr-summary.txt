@@ -1,0 +1,1 @@
+Removed the debug print statement `print("AI-AUDIT-TEST")` by removing the stray `main.swift` file. Additionally, fixed a bug in the `add` function in `playground_swift.swift` that was performing subtraction instead of addition, ensuring that the test suite passes.
