@@ -1,0 +1,2 @@
+- Removed debug print statement in `main.swift` (file deleted).
+- Fixed bug in `add` function in `playground_swift.swift` to correctly add two integers.
