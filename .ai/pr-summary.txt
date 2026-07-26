@@ -1,0 +1,2 @@
+- Removed debug print statement from `main.swift`.
+- Fixed bug in `add` function (changed `-` to `+`) to ensure correctness and pass tests.
