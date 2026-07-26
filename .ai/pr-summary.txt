@@ -1,0 +1,1 @@
+Fixed a logic error in the `add` function where it was subtracting instead of adding. Removed `main.swift` to resolve a code smell (debug print statement).
