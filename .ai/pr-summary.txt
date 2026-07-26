@@ -1,0 +1,1 @@
+Removed the debug print statement `print("AI-AUDIT-TEST")` by deleting the unnecessary `main.swift` file from the root directory.
