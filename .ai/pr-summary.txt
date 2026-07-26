@@ -1,0 +1,1 @@
+Removed unused `main.swift` file from the root directory, which contained a debug print statement and was not part of the project's library targets.
