@@ -1,0 +1,1 @@
+Removed a debug print statement from `main.swift` to resolve a code smell.
