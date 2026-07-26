@@ -1,0 +1,3 @@
+Summary of Changes:
+- Resolved a code smell by ensuring the debug print statement in `main.swift` is removed.
+- Fixed a bug in `Sources/playground-swift/playground_swift.swift` where the `add` function was performing subtraction instead of addition, allowing the test suite to pass.
